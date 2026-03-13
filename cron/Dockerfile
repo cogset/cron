@@ -1,7 +1,7 @@
 # Cron
 # Cogset Open Source Group
 
-FROM debian:jessie
+FROM debian:bookworm-slim
 
 MAINTAINER Cogset <cogset@funcuter.org>
 
